@@ -1,0 +1,5 @@
+collective,op,data_size,algorithm,protocol,channel_id,flow_id,src,dest,flow_size,chunk_id,chunk_count,conn_type,parent_flow_ids,prev_flow_ids
+DP_0_0_0_3_67108864,3,67108864,1,2,0,0,0,1,33554432,0,2,RING,,1
+DP_0_0_0_3_67108864,3,67108864,1,2,0,2,0,1,33554432,1,2,RING,1,1
+DP_0_0_0_3_67108864,3,67108864,1,2,0,1,1,0,33554432,0,2,RING,,0
+DP_0_0_0_3_67108864,3,67108864,1,2,0,3,1,0,33554432,1,2,RING,0,0
